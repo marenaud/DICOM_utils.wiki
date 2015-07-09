@@ -6,5 +6,7 @@ Currently, the following DICOM fields are mangled:
 RTPlanTime, ReviewTime, StudyTime, RTPlanDate, ReviewDate, StudyDate,
 PatientBirthDate, PatientName, PatientID, StudyID, ReviewerName.
 
+UIDs are kept unchanged, and all files in the folder will be assigned the same (randomly generated) PatientID and StudyID.
+
 # Example
 `python anonymize_dicom.py /home/marc/ent_folder -n ENT_PATIENT`
